@@ -2929,9 +2929,9 @@ dependencies = [
 
 [[package]]
 name = "sentry_protos"
-version = "0.122.0"
+version = "0.130.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "53e1cb9688079d58a1358240f8b7b97b5abec27a2e8c410912ecd29814f4094d"
+checksum = "9c51334ffef7f46bae2a6468052a2f27d55dd24a107da58e031fbf061184d660"
 dependencies = [
  "prost",
  "prost-types",
