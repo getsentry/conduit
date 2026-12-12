@@ -10,7 +10,7 @@ dev = [
     "devservices>=1.5.5",
     "prek>=0.6.0",
     "sentry-devenv>=1.40.0",
-    "sentry-protos>=0.130.0",
+    "sentry-protos>=0.133.0",
 ]
 
 [tool.uv]
