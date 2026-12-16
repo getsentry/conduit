@@ -232,7 +232,7 @@ the private key.
 
 ### Running the application
 
-First ensure that redis is running with `devservices`:
+First ensure that redis is running with `devservices`. `devservices` comes from [getsentry/setup](https://github.com/getsentry/setup)'s global tools. Without getsentry/setup, install it with `uv tool install devservices`.
 
 ```bash
 devservices up
