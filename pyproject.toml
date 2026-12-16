@@ -6,10 +6,10 @@ version = "0.0.0"
 
 [dependency-groups]
 dev = [
-    "black==26.10.1",
-    "prek>=0.6.0",
+    "black==26.12.0",
+    "prek>=0.6.1",
     "sentry-devenv>=1.40.0",
-    "sentry-protos>=0.133.0",
+    "sentry-protos>=0.135.0",
 ]
 
 [tool.uv]
