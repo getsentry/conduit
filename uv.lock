@@ -70,7 +70,7 @@ dev = [
     { name = "black", specifier = "==26.12.0" },
     { name = "devservices", specifier = ">=1.5.5" },
     { name = "prek", specifier = ">=0.6.1" },
-    { name = "sentry-devenv", specifier = ">=1.40.0" },
+    { name = "sentry-devenv", specifier = ">=1.41.0" },
     { name = "sentry-protos", specifier = ">=0.135.0" },
 ]
 
@@ -234,15 +234,14 @@ wheels = [
 
 [[package]]
 name = "sentry-devenv"
-version = "1.40.0"
+version = "1.41.0"
 source = { registry = "https://sfw.security.sentry.io/pypi/simple" }
 dependencies = [
-    { name = "sentry-sdk" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://sfw.security.sentry.io/pypi/packages/41/37/bf2905d60a2f7b47b959a4de29660275d6fb9904c4837cc2e8cd52891d7b/sentry_devenv-1.40.0.tar.gz", hash = "sha256:a450248c333b1e8a8665c98cb0266b9aff7b3710c6cbd9a5dcda7eac91b94ad0", size = 82321, upload-time = "2026-11-10T21:19:15.721Z" }
+sdist = { url = "https://sfw.security.sentry.io/pypi/packages/57/e2/8103c8606d5f6c25fc59540a0a35c63be7e14ac2bce8d345a153b3623889/sentry_devenv-1.41.0.tar.gz", hash = "sha256:f8fe513c2726118daa22f3d8529abadb255d9172383e7e27b8e09d6f23600e5e", size = 93853, upload-time = "2026-12-15T21:28:30.918Z" }
 wheels = [
-    { url = "https://sfw.security.sentry.io/pypi/packages/17/b2/518a0876e9c344350e3b96a4c290a8ee37001753dba237ef3dd2857a0d71/sentry_devenv-1.40.0-py3-none-any.whl", hash = "sha256:abca5b8aa7afba0fc4aebbe33aba16bffd708074edf58f48b8c07071f75a9b55", size = 106187, upload-time = "2026-11-10T21:19:14.457Z" },
+    { url = "https://sfw.security.sentry.io/pypi/packages/f6/3b/f83d6e4d2ff25fc350cafbc9d0a0fe4e497406ab105ace2f3f10f24fe6a1/sentry_devenv-1.41.0-py3-none-any.whl", hash = "sha256:5849ade91be3b005016f95689647468f227075526c7a47669265ad5f7539c038", size = 119986, upload-time = "2026-12-15T21:28:29.871Z" },
 ]
 
 [[package]]
