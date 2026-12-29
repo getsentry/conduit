@@ -69,7 +69,7 @@ dev = [
     { name = "black", specifier = "==26.12.0" },
     { name = "devservices", specifier = ">=1.5.5" },
     { name = "prek", specifier = ">=0.6.1" },
-    { name = "sentry-protos", specifier = ">=0.135.0" },
+    { name = "sentry-protos", specifier = ">=0.141.0" },
 ]
 
 [[package]]
@@ -245,16 +245,16 @@ wheels = [
 
 [[package]]
 name = "sentry-protos"
-version = "0.135.0"
+version = "0.141.0"
 source = { registry = "https://sfw.security.sentry.io/pypi/simple" }
 dependencies = [
     { name = "grpc-stubs" },
     { name = "grpcio" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://sfw.security.sentry.io/pypi/packages/c5/2e/40d0ebe528fcf14cb7cf401fc070018e1b4b13c140fb1d5cbbc4cd8c99d7/sentry_protos-0.135.0.tar.gz", hash = "sha256:d7e3fe58b581601a8127b3acab0e201a4f676a41cfd16fcab35ed2a9bbbc65a7", size = 308730, upload-time = "2026-12-03T21:40:41.154Z" }
+sdist = { url = "https://sfw.security.sentry.io/pypi/packages/34/f6/28dd4eb3d7c5061664414fcca504913df02a1299c7730660b924c4150bf3/sentry_protos-0.141.0.tar.gz", hash = "sha256:eb88231cf2dd57a284ffaa193764f8a8b055ab4c392b116eea8e7e9283dd0106", size = 314956, upload-time = "2026-12-18T22:19:37.443Z" }
 wheels = [
-    { url = "https://sfw.security.sentry.io/pypi/packages/e1/14/2287948101c1e721ac5c520afb40cf985ec6e4c9b82f7d395413e83fa8f2/sentry_protos-0.135.0-py3-none-any.whl", hash = "sha256:93d580ceddcf49486f791db68d8fc2354bf559fa06427693cb82c84938f152ed", size = 977446, upload-time = "2026-12-03T21:40:39.047Z" },
+    { url = "https://sfw.security.sentry.io/pypi/packages/20/9d/b9145c43a16779f26811510a7bc4d8cdb4ad7758c8dcf2c2272edc9bc67c/sentry_protos-0.141.0-py3-none-any.whl", hash = "sha256:786f77bb1a552053df37e0ed4caac00fe2ec042c1644596875b6cd0ec009a267", size = 998921, upload-time = "2026-12-18T22:19:36.112Z" },
 ]
 
 [[package]]
