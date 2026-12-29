@@ -201,18 +201,22 @@ For TypeScript/JavaScript applications, use the official [client library](https:
 
 ## Local Development
 
-Initialize your development environment with `direnv` and `devenv`:
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/) and
+[rustup](https://rustup.rs) (`brew bundle` installs rustup), then set up the repository:
 
 ```bash
-direnv allow
-devenv sync
+uv sync --locked
+uv run --locked prek install --prepare-hooks -f
+cp .env.default .env
 ```
+
+`uv run <command>` runs the Python tools from `.venv`. With [direnv](https://direnv.net), run
+`direnv allow` once to put them on your `PATH` instead.
 
 ### Configuration
 
-The initial run of `devenv sync` will create a `.env` file for you based off of `.env.default`.
-This default configuration is intended to work well with Sentry's development environment.
-By default the sentry-sdk DSN is not provided.
+The services read their configuration from `.env`. The defaults in `.env.default` are intended to
+work well with Sentry's development environment. By default the sentry-sdk DSN is not provided.
 
 #### Generating a JWT keypair for local development
 
@@ -235,7 +239,7 @@ the private key.
 First ensure that redis is running with `devservices`:
 
 ```bash
-devservices up
+uv run devservices up
 ```
 
 You can run each conduit service with `cargo run`:
